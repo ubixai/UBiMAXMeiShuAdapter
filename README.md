@@ -1,0 +1,2 @@
+# UBiMAXMeiShuAdapter
+UBiMAXMeiShuAdapter
