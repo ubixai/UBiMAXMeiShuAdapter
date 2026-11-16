@@ -1,0 +1,6 @@
+framework module UBiMAXMeiShuAdapter {
+  umbrella header "UBiMAXMeiShuAdapter-umbrella.h"
+
+  export *
+  module * { export * }
+}
